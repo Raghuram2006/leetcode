@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Raghuram2006/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Raghuram2006/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Raghuram2006/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3788-maximum-score-of-a-split](https://github.com/Raghuram2006/leetcode/tree/master/3788-maximum-score-of-a-split) |
 ## Enumeration
 |  |
 | ------- |
@@ -65,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Raghuram2006/leetcode/tree/master/1920-build-array-from-permutation) |
+## Prefix Sum
+|  |
+| ------- |
+| [3788-maximum-score-of-a-split](https://github.com/Raghuram2006/leetcode/tree/master/3788-maximum-score-of-a-split) |
 <!---LeetCode Topics End-->
