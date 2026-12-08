@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Raghuram2006/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Raghuram2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Raghuram2006/leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Math
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Raghuram2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Raghuram2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
